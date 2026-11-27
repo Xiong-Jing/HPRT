@@ -26,7 +26,7 @@ The paper describes the following workloads and measurements:
 - **GUITAR and APPLE**: performance comparisons between Sunway and an NVIDIA RTX 3080 Ti GPU.
 - **Measurements**: each benchmark configuration was run independently five times; reported times are the averages. Timing covers the optimized hotspot functions, including their internal communication, rather than the entire rendering process.
 
-Blender and Cycles are cited at <https://www.blender.org/> and <http://www.cycles-renderer.org/> as software sources. The paper does not specify the original providers or download links for the three scenes.
+Blender and Cycles are cited at <https://www.blender.org/> and <http://www.cycles-renderer.org/> as software sources.
 
 The current repository provides source code. Scene packages and per-run timing data are not included as identifiable files.
 
