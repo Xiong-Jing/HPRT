@@ -28,7 +28,7 @@ The paper describes the following workloads and measurements:
 
 Blender and Cycles are cited at <https://www.blender.org/> and <http://www.cycles-renderer.org/> as software sources.
 
-The current repository provides source code. Scene packages and per-run timing data are not included as identifiable files.
+The current repository provides source code.
 
 ## Contact
 
